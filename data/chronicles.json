@@ -1420,6 +1420,28 @@
         "The Great Acceleration",
         "Anthropocene"
       ]
+    },
+    {
+      "id": "chr-0089",
+      "title": "Human Labor Ascends Into Credentialed Abstraction",
+      "slug": "human-labor-ascends-into-credentialed-abstraction",
+      "axes": [
+        "economy",
+        "technology",
+        "consciousness",
+        "governance",
+        "culture",
+        "biology"
+      ],
+      "publishedAt": "2026-11-29T17:43:54.690Z",
+      "wordCount": 947,
+      "references": [
+        "Taylorism",
+        "Fordism",
+        "The Protestant Ethic and the Spirit of Capitalism",
+        "Cultural capital",
+        "Credentialism"
+      ]
     }
   ]
 }
