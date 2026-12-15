@@ -1442,6 +1442,26 @@
         "Cultural capital",
         "Credentialism"
       ]
+    },
+    {
+      "id": "chr-0090",
+      "title": "Human Touch Recedes Behind Mediated Interfaces",
+      "slug": "human-touch-recedes-behind-mediated-interfaces",
+      "axes": [
+        "technology",
+        "biology",
+        "culture",
+        "consciousness"
+      ],
+      "publishedAt": "2026-12-15T06:31:05.062Z",
+      "wordCount": 1037,
+      "references": [
+        "Marshall McLuhan",
+        "Harry Harlow maternal deprivation experiments",
+        "John Bowlby attachment theory",
+        "Stephen Porges polyvagal theory",
+        "Edward T. Hall proxemics"
+      ]
     }
   ]
 }
