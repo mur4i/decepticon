@@ -1462,6 +1462,26 @@
         "Stephen Porges polyvagal theory",
         "Edward T. Hall proxemics"
       ]
+    },
+    {
+      "id": "chr-0091",
+      "title": "Human Coordination Scales Beyond Direct Reciprocity",
+      "slug": "human-coordination-scales-beyond-direct-reciprocity",
+      "axes": [
+        "governance",
+        "biology",
+        "culture",
+        "economy",
+        "consciousness"
+      ],
+      "publishedAt": "2026-12-16T04:17:08.542Z",
+      "wordCount": 945,
+      "references": [
+        "Dunbar's number",
+        "Leviathan",
+        "Imagined Communities",
+        "Governing the Commons"
+      ]
     }
   ]
 }
