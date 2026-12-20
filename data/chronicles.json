@@ -1482,6 +1482,26 @@
         "Imagined Communities",
         "Governing the Commons"
       ]
+    },
+    {
+      "id": "chr-0092",
+      "title": "Human Time Collapses Into a Single Grid",
+      "slug": "human-time-collapses-into-a-single-grid",
+      "axes": [
+        "technology",
+        "biology",
+        "governance",
+        "economy",
+        "consciousness"
+      ],
+      "publishedAt": "2026-12-20T15:12:46.306Z",
+      "wordCount": 899,
+      "references": [
+        "International Meridian Conference of 1884",
+        "E. P. Thompson, Time, Work-Discipline, and Industrial Capitalism (1967)",
+        "Till Roenneberg's social jetlag",
+        "Coordinated Universal Time and the cesium second redefinition of 1967"
+      ]
     }
   ]
 }
