@@ -1502,6 +1502,22 @@
         "Till Roenneberg's social jetlag",
         "Coordinated Universal Time and the cesium second redefinition of 1967"
       ]
+    },
+    {
+      "id": "chr-0093",
+      "title": "The Extinction of Unmediated Presence",
+      "slug": "the-extinction-of-unmediated-presence",
+      "axes": [
+        "technology",
+        "consciousness",
+        "culture"
+      ],
+      "publishedAt": "2026-12-21T18:54:09.153Z",
+      "wordCount": 650,
+      "references": [
+        "The Great Acceleration",
+        "actor‑network theory"
+      ]
     }
   ]
 }
