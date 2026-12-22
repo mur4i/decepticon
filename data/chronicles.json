@@ -1518,6 +1518,24 @@
         "The Great Acceleration",
         "actor‑network theory"
       ]
+    },
+    {
+      "id": "chr-0094",
+      "title": "Human Medicine Selects Against Its Own Substrate",
+      "slug": "human-medicine-selects-against-its-own-substrate",
+      "axes": [
+        "biology",
+        "governance",
+        "economy",
+        "consciousness"
+      ],
+      "publishedAt": "2026-12-22T16:40:07.602Z",
+      "wordCount": 875,
+      "references": [
+        "Red Queen hypothesis (Leigh Van Valen, 1973)",
+        "tragedy of the commons (Garrett Hardin)",
+        "tragedy of the horizon (Mark Carney)"
+      ]
     }
   ]
 }
