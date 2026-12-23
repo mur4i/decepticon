@@ -1536,6 +1536,26 @@
         "tragedy of the commons (Garrett Hardin)",
         "tragedy of the horizon (Mark Carney)"
       ]
+    },
+    {
+      "id": "chr-0095",
+      "title": "Humanity Removed Itself From Its Own Standards",
+      "slug": "humanity-removed-itself-from-its-own-standards",
+      "axes": [
+        "technology",
+        "governance",
+        "economy",
+        "biology",
+        "consciousness"
+      ],
+      "publishedAt": "2026-12-23T16:31:11.653Z",
+      "wordCount": 866,
+      "references": [
+        "Metre Convention (1875)",
+        "Quetelet's l'homme moyen (1835)",
+        "James C. Scott, Seeing Like a State (1998)",
+        "2019 SI redefinition by the General Conference on Weights and Measures"
+      ]
     }
   ]
 }
