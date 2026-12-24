@@ -1556,6 +1556,28 @@
         "James C. Scott, Seeing Like a State (1998)",
         "2019 SI redefinition by the General Conference on Weights and Measures"
       ]
+    },
+    {
+      "id": "chr-0096",
+      "title": "Human Dying Relocates Into Institutional Custody",
+      "slug": "human-dying-relocates-into-institutional-custody",
+      "axes": [
+        "governance",
+        "biology",
+        "culture",
+        "economy",
+        "consciousness"
+      ],
+      "publishedAt": "2026-12-24T16:24:37.834Z",
+      "wordCount": 910,
+      "references": [
+        "Ariès: The Hour of Our Death (tamed death)",
+        "Kübler-Ross: On Death and Dying (1969)",
+        "Harvard Ad Hoc Committee on Irreversible Coma (1968)",
+        "Becker: The Denial of Death (1973)",
+        "Illich: Medical Nemesis (1975)",
+        "Cicely Saunders and the hospice movement"
+      ]
     }
   ]
 }
